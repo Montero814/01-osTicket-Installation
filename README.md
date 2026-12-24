@@ -7,13 +7,11 @@
 
 ## Screenshot evidence
 
-### O7 — O7 osticket prerequisites
+<img width="1482" height="920" alt="04-osticket-installer png" src="https://github.com/user-attachments/assets/9688cb69-8431-45a1-9e55-9e271931cb52" />
 
-![O7-osticket-prerequisites.png](screenshots/O7-osticket-prerequisites.png)
 
-### O8 — O8 osticket installation complete
+<img width="1879" height="912" alt="Congratulations" src="https://github.com/user-attachments/assets/21535f84-fbc2-4904-ab7c-7e6823b67afb" />
 
-![O8-osticket-installation-complete.png](screenshots/O8-osticket-installation-complete.png)
 
 ## Evidence limits
 
