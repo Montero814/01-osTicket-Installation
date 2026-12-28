@@ -1,4 +1,11 @@
-# 01-osTicket-Installation
+# osTicket: Prerequisites and Installation
+
+**Author:** Arlette Montero
+
+## Project summary
+
+This project documents the osTicket installer prerequisite check and successful installation on FZ-ADMIN-AM. The application runs on Apache 2.4, PHP 8.3 and MariaDB. The screenshots show the prerequisite screen and installation-complete confirmation. The web stack configuration is documented separately in Project 02.
+
 ## Environment
 
 - Host: FZ-ADMIN-AM (Windows 11 Pro)
@@ -12,9 +19,6 @@
 
 <img width="1879" height="912" alt="Congratulations" src="https://github.com/user-attachments/assets/21535f84-fbc2-4904-ab7c-7e6823b67afb" />
 
-
-## Evidence limits
-
 Evidence: O7 (prerequisites), O8 (installation complete).
 
 ## Skills demonstrated
@@ -25,4 +29,3 @@ Evidence: O7 (prerequisites), O8 (installation complete).
 
 ---
 [Back to Arlette's GitHub profile](https://github.com/Montero814)
-
